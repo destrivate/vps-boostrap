@@ -42,7 +42,7 @@ sudo ./bootstrap.sh
 
 ---
 
-<img src="./assets/island.png" width="85%" alt="VPS Bootstrap">
+![Island](./assets/island.png)
 
 </td>
 </tr>
