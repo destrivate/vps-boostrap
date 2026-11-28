@@ -1,34 +1,53 @@
+ <div align="center">
+
+<table>
+<tr>
+<td align="center">
+
 # 🚀 VPS Bootstrap
+
+**POWERFUL • SIMPLE • RELIABLE**
 
 ---
 
-## ✨ Overview
+### ✨ Overview
 
-**VPS Bootstrap** is a toolkit designed to simplify the initial setup and configuration of a VPS server.
+VPS Bootstrap is a toolkit designed to simplify the initial setup and configuration of a VPS server.
 
 Get your server ready for your projects with a clean and straightforward workflow.
 
-## 📥 Installation
+---
+
+### 📥 Installation
 
 ```bash
 git clone YOUR_REPOSITORY_URL
 cd vps-bootstrap
 ```
 
-## 🚀 Usage
+### ⚡ Usage
 
 ```bash
 chmod +x bootstrap.sh
 sudo ./bootstrap.sh
 ```
 
-## 🖥️ Supported Systems
+---
 
-- Ubuntu
-- Debian
+### 🖥️ Supported Systems
+
+| Ubuntu | Debian |
+|:---:|:---:|
+| ✅ | ✅ |
 
 ---
 
-<p align="center">
-  <img src="./assets/island.png" width="100%" alt="island">
-</p>
+<img src="./assets/island.png" width="85%" alt="VPS Bootstrap">
+
+**Made with ❤️ for server administrators**
+
+</td>
+</tr>
+</table>
+
+</div>
