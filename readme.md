@@ -1,7 +1,5 @@
 # 🚀 VPS Bootstrap
 
-**POWERFUL • SIMPLE • RELIABLE**
-
 ---
 
 ### ✨ Overview
@@ -33,9 +31,3 @@ sudo ./bootstrap.sh
 | Ubuntu | Debian |
 |:---:|:---:|
 | ✅ | ✅ |
-
----
-
-<div align="center">
-  <img src="./assets/island.png" alt="Island" width="100%">
-</div>
