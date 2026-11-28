@@ -1,9 +1,3 @@
- <div align="center">
-
-<table>
-<tr>
-<td align="center">
-
 # 🚀 VPS Bootstrap
 
 **POWERFUL • SIMPLE • RELIABLE**
@@ -21,7 +15,7 @@ Get your server ready for your projects with a clean and straightforward workflo
 ### 📥 Installation
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/destrivate/vps-boostrap
 cd vps-bootstrap
 ```
 
@@ -42,10 +36,6 @@ sudo ./bootstrap.sh
 
 ---
 
-![Island](./assets/island.png)
-
-</td>
-</tr>
-</table>
-
+<div align="center">
+  <img src="./assets/island.png" alt="Island" width="100%">
 </div>
