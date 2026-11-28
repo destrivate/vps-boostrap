@@ -44,8 +44,6 @@ sudo ./bootstrap.sh
 
 <img src="./assets/island.png" width="85%" alt="VPS Bootstrap">
 
-**Made with ❤️ for server administrators**
-
 </td>
 </tr>
 </table>
